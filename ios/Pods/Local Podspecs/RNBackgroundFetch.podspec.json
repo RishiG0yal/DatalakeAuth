@@ -1,0 +1,62 @@
+{
+  "name": "RNBackgroundFetch",
+  "cocoapods_version": ">= 1.10.0",
+  "version": "4.4.2",
+  "summary": "iOS & Android BackgroundFetch API implementation for React Native",
+  "description": "iOS BackgroundFetch API Implementation",
+  "homepage": "https://transistorsoft.github.io/react-native-background-fetch",
+  "license": "MIT",
+  "authors": "Chris Scott, Transistor Software <chris@transistorsoft.com>",
+  "source": {
+    "git": "https://github.com/transistorsoft/react-native-background-fetch.git",
+    "tag": "4.4.2"
+  },
+  "requires_arc": true,
+  "platforms": {
+    "ios": "13.4"
+  },
+  "preserve_paths": [
+    "docs",
+    "CHANGELOG.md",
+    "LICENSE",
+    "package.json",
+    "RNBackgroundFetch.ios.js"
+  ],
+  "source_files": [
+    "ios/RNBackgroundFetch/RNBackgroundFetch.h",
+    "ios/RNBackgroundFetch/RNBackgroundFetch.mm"
+  ],
+  "dependencies": {
+    "TSBackgroundFetch": [
+      "~> 4.1.0"
+    ],
+    "React-Core": [],
+    "RCT-Folly": [
+      "2024.01.01.00"
+    ],
+    "glog": [],
+    "React-RCTFabric": [],
+    "React-Codegen": [],
+    "RCTRequired": [],
+    "RCTTypeSafety": [],
+    "ReactCommon/turbomodule/bridging": [],
+    "ReactCommon/turbomodule/core": [],
+    "React-NativeModulesApple": [],
+    "Yoga": [],
+    "React-Fabric": [],
+    "React-graphics": [],
+    "React-utils": [],
+    "React-featureflags": [],
+    "React-debug": [],
+    "React-ImageManager": [],
+    "React-rendererdebug": [],
+    "DoubleConversion": [],
+    "hermes-engine": []
+  },
+  "compiler_flags": "-DFOLLY_NO_CONFIG -DFOLLY_MOBILE=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -Wno-comma -Wno-shorten-64-to-32",
+  "pod_target_xcconfig": {
+    "HEADER_SEARCH_PATHS": "\"$(PODS_ROOT)/boost\" \"$(PODS_ROOT)/Headers/Private/Yoga\"",
+    "CLANG_CXX_LANGUAGE_STANDARD": "c++20",
+    "OTHER_CPLUSPLUSFLAGS": "$(inherited) -DFOLLY_NO_CONFIG -DFOLLY_MOBILE=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -Wno-comma -Wno-shorten-64-to-32"
+  }
+}

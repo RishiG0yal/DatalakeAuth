@@ -1,0 +1,6 @@
+module Pods_DatalakeAuth {
+  umbrella header "Pods-DatalakeAuth-umbrella.h"
+
+  export *
+  module * { export * }
+}

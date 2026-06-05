@@ -1,0 +1,1 @@
+../../../../../node_modules/react-native-quick-sqlite/cpp/sqlite3.h

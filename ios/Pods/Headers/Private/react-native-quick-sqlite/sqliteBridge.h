@@ -1,0 +1,1 @@
+../../../../../node_modules/react-native-quick-sqlite/cpp/sqliteBridge.h
